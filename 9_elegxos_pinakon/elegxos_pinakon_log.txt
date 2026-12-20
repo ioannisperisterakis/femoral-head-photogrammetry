@@ -1,0 +1,22 @@
+
+══════ st5 ══════
+Πίν. 4.8 παχύμετρο: n=11, μέση 60.64, σ 0.16, συστάδα κορυφής 60.81–60.83 (4), λοιπές 60.53, εκτιμητής 60.83 ± 0,03, s = 151.476 ± 0.075
+Πίν. 4.7 / 3.1 φωτογρ.: V 244055, E 732171, F 488114, συνοριακές 0 (0 οπές), μη πολλαπλές 0, συνιστώσες 1, χ -2, γένος 2, διάμεση ακμή 0.1945 mm
+Πίν. 4.7 / 3.1 Raptor: V 202441, E 606635, F 404193, συνοριακές 695 (4 οπές), μη πολλαπλές 2, συνιστώσες 1, χ -1, γένος None, διάμεση ακμή 0.2184 mm
+W_max Raptor 60.841 mm (+0.02 % από το παχύμετρο)
+Πίν. 4.4: εικόνες 202, με θέση 187 (92.6 %), landmarks (log) 49764, RMSE (log) 1.97 px, διαφορά τελικής εστιακής 7.57 %
+Πίν. 3.3 / 4.5 ανά δακτύλιο (λήψεις, χωρίς θέση): U_high 30/3, U_eq 23/4, U_low 27/8, L_low 31/0, L_eq 32/0, L_high 28/0, L_higher 31/0
+Πίν. 4.6: αρχική εστιακή [3783, 3349], άνω όριο (αρχική + 0,2·max(w,h)) [4553, 4118], τελική [4430, 4118], κύριο σημείο [[-2, -192], [-27, -20]], όριο ±[170.25, 192.35]
+Πίν. 3.5: 3405×3847 (13.1 MP), συντελεστής ×1.5098 (6,86 → 10.357 mm), ισοδύναμη 35 mm 36 (ορθή 40), μετατόπιση κύριου σημείου (-81, -653), όριο ±170 / ±192
+Πίν. 3.6 (.mg): {"FeatureExtraction_1": {"describerTypes": ["dspsift"], "describerPreset": "normal", "maxThreads": 2, "masksFolder": "D:/photogrammetry_st5_iphone/masks_crop"}, "ImageMatching_1": {"method": "SequentialAndVocabularyTree", "minNbImages": 200}, "FeatureMatching_1": {"minRequired2DMotion": 3.0}, "StructureFromMotion_1": {"localizerEstimator": "acransac", "observationConstraint": "Scale"}, "DepthMap_1": {"downscale": 2, "maxTCams": 10}, "Meshing_1": {"maxPoints": 5000000}, "MeshFiltering_1": {"smoothingIterations": 5, "filterLargeTrianglesFactor": 60.0}}
+
+══════ st3 ══════
+Πίν. 4.8 παχύμετρο: n=10, μέση 61.99, σ 0.04, συστάδα κορυφής 62.04–62.05 (2), λοιπές 61.97, εκτιμητής 62.05 ± 0,03, s = 178.148 ± 0.086
+Πίν. 4.7 / 3.1 φωτογρ.: V 282611, E 847833, F 565222, συνοριακές 0 (0 οπές), μη πολλαπλές 0, συνιστώσες 1, χ 0, γένος 1, διάμεση ακμή 0.1801 mm
+Πίν. 4.7 / 3.1 Raptor: V 207275, E 620330, F 413053, συνοριακές 1513 (5 οπές), μη πολλαπλές 6, συνιστώσες 1, χ -2, γένος None, διάμεση ακμή 0.2185 mm
+W_max Raptor 62.666 mm (+0.99 % από το παχύμετρο)
+Πίν. 4.4: εικόνες 191, με θέση 183 (95.8 %), landmarks (log) 79002, RMSE (log) 1.45 px, διαφορά τελικής εστιακής 0.09 %
+Πίν. 3.3 / 4.5 ανά δακτύλιο (λήψεις, χωρίς θέση): U_low 32/0, U_eq 24/0, U_high 30/0, L_high 32/0, L_higher 22/8, L_eq 23/0, L_low 28/0
+Πίν. 4.6: αρχική εστιακή [4614, 4614], άνω όριο (αρχική + 0,2·max(w,h)) [5412, 5412], τελική [5412, 5407], κύριο σημείο [[-164, 33], [-164, 173]], όριο ±[164.05, 199.55]
+Πίν. 3.5: 3281×3991 (13.1 MP), συντελεστής ×1.9510 (6,86 → 13.384 mm), ισοδύναμη 35 mm 47 (ορθή 47), μετατόπιση κύριου σημείου (-414, 386), όριο ±164 / ±200
+Πίν. 3.6 (.mg): {"FeatureExtraction_1": {"describerTypes": ["dspsift"], "describerPreset": "normal", "maxThreads": 2, "masksFolder": "D:/photogrammetry st3_iphone/masks_small"}, "ImageMatching_1": {"method": "SequentialAndVocabularyTree", "minNbImages": 200}, "FeatureMatching_1": {"minRequired2DMotion": 3.0}, "StructureFromMotion_1": {"localizerEstimator": "acransac", "observationConstraint": "Scale"}, "DepthMap_1": {"downscale": 2, "maxTCams": 6}, "Meshing_1": {"maxPoints": 5000000}, "MeshFiltering_1": {"smoothingIterations": 5, "filterLargeTrianglesFactor": 60.0}}

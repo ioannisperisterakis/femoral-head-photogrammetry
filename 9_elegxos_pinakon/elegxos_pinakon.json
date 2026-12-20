@@ -1,0 +1,328 @@
+{
+ "st5": {
+  "caliper": {
+   "n": 11,
+   "mean": 60.63818181818183,
+   "sd": 0.16314522253613042,
+   "cluster": [
+    60.81,
+    60.83,
+    4
+   ],
+   "rest_mean": 60.53428571428572,
+   "estimate": 60.83,
+   "scale": 151.47621349050945,
+   "scale_unc": 0.07470469184144803
+  },
+  "topo_photo": {
+   "V": 244055,
+   "E": 732171,
+   "F": 488114,
+   "boundary_edges": 0,
+   "holes": 0,
+   "nonmanifold": 0,
+   "components": 1,
+   "chi": -2,
+   "genus": 2,
+   "median_edge": 0.19452382834969228
+  },
+  "topo_ref": {
+   "V": 202441,
+   "E": 606635,
+   "F": 404193,
+   "boundary_edges": 695,
+   "holes": 4,
+   "nonmanifold": 2,
+   "components": 1,
+   "chi": -1,
+   "genus": null,
+   "median_edge": 0.21844644652636452
+  },
+  "W_ref": 60.841324052407025,
+  "ref_vs_caliper_pct": 0.018615900718432776,
+  "sfm": {
+   "images": 202,
+   "posed": 187,
+   "per_ring": [
+    [
+     "U_high",
+     30,
+     3
+    ],
+    [
+     "U_eq",
+     23,
+     4
+    ],
+    [
+     "U_low",
+     27,
+     8
+    ],
+    [
+     "L_low",
+     31,
+     0
+    ],
+    [
+     "L_eq",
+     32,
+     0
+    ],
+    [
+     "L_high",
+     28,
+     0
+    ],
+    [
+     "L_higher",
+     31,
+     0
+    ]
+   ],
+   "log_rmse": 1.97092,
+   "log_landmarks": 49764,
+   "focal_initial": [
+    3783.49,
+    3348.79
+   ],
+   "focal_final": [
+    4429.95,
+    4118.19
+   ],
+   "focal_upper_bound": [
+    4552.889999999999,
+    4118.1900000000005
+   ],
+   "focal_diff_pct": 7.570316085464737,
+   "principal_point": [
+    [
+     -2.26039488922592,
+     -192.35000000000002
+    ],
+    [
+     -27.278474095548535,
+     -20.48574682732305
+    ]
+   ],
+   "pp_bound": [
+    170.25,
+    192.35000000000002
+   ]
+  },
+  "crop": {
+   "size": [
+    3405,
+    3847
+   ],
+   "MP": 13.099035,
+   "factor": 1.5097797356828195,
+   "focal_mm": 10.357088986784143,
+   "f35": 36,
+   "f35_correct": 40,
+   "pp_shift": [
+    -80.75,
+    -652.8
+   ],
+   "pp_limit": [
+    170.25,
+    192.35000000000002
+   ]
+  },
+  "mg": {
+   "FeatureExtraction_1": {
+    "describerTypes": [
+     "dspsift"
+    ],
+    "describerPreset": "normal",
+    "maxThreads": 2,
+    "masksFolder": "D:/photogrammetry_st5_iphone/masks_crop"
+   },
+   "ImageMatching_1": {
+    "method": "SequentialAndVocabularyTree",
+    "minNbImages": 200
+   },
+   "FeatureMatching_1": {
+    "minRequired2DMotion": 3.0
+   },
+   "StructureFromMotion_1": {
+    "localizerEstimator": "acransac",
+    "observationConstraint": "Scale"
+   },
+   "DepthMap_1": {
+    "downscale": 2,
+    "maxTCams": 10
+   },
+   "Meshing_1": {
+    "maxPoints": 5000000
+   },
+   "MeshFiltering_1": {
+    "smoothingIterations": 5,
+    "filterLargeTrianglesFactor": 60.0
+   }
+  }
+ },
+ "st3": {
+  "caliper": {
+   "n": 10,
+   "mean": 61.98899999999999,
+   "sd": 0.04383048152953679,
+   "cluster": [
+    62.04,
+    62.05,
+    2
+   ],
+   "rest_mean": 61.974999999999994,
+   "estimate": 62.05,
+   "scale": 178.1476698316134,
+   "scale_unc": 0.08613102489844322
+  },
+  "topo_photo": {
+   "V": 282611,
+   "E": 847833,
+   "F": 565222,
+   "boundary_edges": 0,
+   "holes": 0,
+   "nonmanifold": 0,
+   "components": 1,
+   "chi": 0,
+   "genus": 1,
+   "median_edge": 0.18009296802956867
+  },
+  "topo_ref": {
+   "V": 207275,
+   "E": 620330,
+   "F": 413053,
+   "boundary_edges": 1513,
+   "holes": 5,
+   "nonmanifold": 6,
+   "components": 1,
+   "chi": -2,
+   "genus": null,
+   "median_edge": 0.21850400453996274
+  },
+  "W_ref": 62.66612026446509,
+  "ref_vs_caliper_pct": 0.9929416026834836,
+  "sfm": {
+   "images": 191,
+   "posed": 183,
+   "per_ring": [
+    [
+     "U_low",
+     32,
+     0
+    ],
+    [
+     "U_eq",
+     24,
+     0
+    ],
+    [
+     "U_high",
+     30,
+     0
+    ],
+    [
+     "L_high",
+     32,
+     0
+    ],
+    [
+     "L_higher",
+     22,
+     8
+    ],
+    [
+     "L_eq",
+     23,
+     0
+    ],
+    [
+     "L_low",
+     28,
+     0
+    ]
+   ],
+   "log_rmse": 1.44689,
+   "log_landmarks": 79002,
+   "focal_initial": [
+    4613.9,
+    4613.9
+   ],
+   "focal_final": [
+    5412.1,
+    5407.39
+   ],
+   "focal_upper_bound": [
+    5412.099999999999,
+    5412.099999999999
+   ],
+   "focal_diff_pct": 0.08710302012616135,
+   "principal_point": [
+    [
+     -164.05,
+     32.74060347756809
+    ],
+    [
+     -164.05,
+     172.82532535362924
+    ]
+   ],
+   "pp_bound": [
+    164.05,
+    199.55
+   ]
+  },
+  "crop": {
+   "size": [
+    3281,
+    3991
+   ],
+   "MP": 13.094471,
+   "factor": 1.9510189928931891,
+   "focal_mm": 13.383990291247278,
+   "f35": 47,
+   "f35_correct": 47,
+   "pp_shift": [
+    -413.5,
+    385.5
+   ],
+   "pp_limit": [
+    164.05,
+    199.55
+   ]
+  },
+  "mg": {
+   "FeatureExtraction_1": {
+    "describerTypes": [
+     "dspsift"
+    ],
+    "describerPreset": "normal",
+    "maxThreads": 2,
+    "masksFolder": "D:/photogrammetry st3_iphone/masks_small"
+   },
+   "ImageMatching_1": {
+    "method": "SequentialAndVocabularyTree",
+    "minNbImages": 200
+   },
+   "FeatureMatching_1": {
+    "minRequired2DMotion": 3.0
+   },
+   "StructureFromMotion_1": {
+    "localizerEstimator": "acransac",
+    "observationConstraint": "Scale"
+   },
+   "DepthMap_1": {
+    "downscale": 2,
+    "maxTCams": 6
+   },
+   "Meshing_1": {
+    "maxPoints": 5000000
+   },
+   "MeshFiltering_1": {
+    "smoothingIterations": 5,
+    "filterLargeTrianglesFactor": 60.0
+   }
+  }
+ }
+}
