@@ -1,0 +1,62 @@
+st3_photogrammetry_clean.obj
+  lines other: {'#': 3}
+  vertices 282611 faces 565222
+  unique vertex positions 282611 duplicates 0
+  unreferenced vertices 0
+  edges 847833 boundary 0 non-manifold(>2) 0
+  components 1 largest faces [565222] main share 100.000%
+  main: max extent 0.34831 units; PCA extents [np.float64(0.3427), np.float64(0.2682), np.float64(0.2582)]
+  edge length units: median 0.001011 mean 0.001032 p5 0.000597 p95 0.001530 min 1.40e-05
+  scale (caliper 62.05 mm / max extent) = 178.148 mm/unit -> median edge 0.1801 mm, mean 0.1839, p95 0.2725; PCA extents mm [np.float64(61.06), np.float64(47.77), np.float64(46.0)]
+
+== photogrammetry (s=178.1477): hull verts 3494, grid max 62.050, local maxima 17
+   angle to global max dir: 0.0 deg
+W=62.050 mm  ratio=1.0000  angles to PCA axes 1/2/3: 13.9/77.0/85.2  endpoints along ax1: -26.3, +34.0
+   angle to global max dir: 23.7 deg
+W=61.999 mm  ratio=0.9992  angles to PCA axes 1/2/3: 18.4/84.9/72.3  endpoints along ax1: -25.2, +33.6
+   angle to global max dir: 10.1 deg
+W=61.898 mm  ratio=0.9976  angles to PCA axes 1/2/3: 16.8/74.0/85.1  endpoints along ax1: -25.5, +33.7
+   angle to global max dir: 56.8 deg
+W=54.973 mm  ratio=0.8860  angles to PCA axes 1/2/3: 42.9/49.4/78.5  endpoints along ax1: +19.4, -20.8
+   angle to global max dir: 57.9 deg
+W=46.380 mm  ratio=0.7475  angles to PCA axes 1/2/3: 71.6/33.4/63.2  endpoints along ax1: -12.9, +1.8
+   angle to global max dir: 61.1 deg
+W=46.266 mm  ratio=0.7456  angles to PCA axes 1/2/3: 74.0/44.0/50.4  endpoints along ax1: -11.4, +1.4
+   angle to global max dir: 66.7 deg
+W=46.248 mm  ratio=0.7453  angles to PCA axes 1/2/3: 75.4/32.6/61.6  endpoints along ax1: -11.0, +0.7
+   angle to global max dir: 60.8 deg
+W=46.095 mm  ratio=0.7429  angles to PCA axes 1/2/3: 72.7/52.5/42.6  endpoints along ax1: -11.4, +2.3
+  tilt 2°: width drop min/max 0.025/0.038 mm
+  tilt 5°: width drop min/max 0.071/0.228 mm
+  tilt 10°: width drop min/max 0.154/0.916 mm
+
+== raptor: hull verts 14847, grid max 62.666, local maxima 20
+   angle to global max dir: 0.0 deg
+W=62.666 mm  ratio=1.0000  angles to PCA axes 1/2/3: 22.5/75.5/73.2  endpoints along ax1: +25.4, -32.5
+   angle to global max dir: 12.2 deg
+W=62.232 mm  ratio=0.9931  angles to PCA axes 1/2/3: 24.6/66.7/82.3  endpoints along ax1: +24.2, -32.4
+   angle to global max dir: 24.3 deg
+W=62.087 mm  ratio=0.9908  angles to PCA axes 1/2/3: 21.9/69.3/83.3  endpoints along ax1: +25.2, -32.4
+   angle to global max dir: 19.3 deg
+W=62.050 mm  ratio=0.9902  angles to PCA axes 1/2/3: 20.2/69.9/88.2  endpoints along ax1: +25.7, -32.5
+   angle to global max dir: 65.9 deg
+W=54.990 mm  ratio=0.8775  angles to PCA axes 1/2/3: 44.0/54.5/67.6  endpoints along ax1: +21.6, -18.0
+   angle to global max dir: 60.8 deg
+W=54.977 mm  ratio=0.8773  angles to PCA axes 1/2/3: 38.3/67.7/60.6  endpoints along ax1: +22.3, -20.9
+   angle to global max dir: 65.0 deg
+W=53.973 mm  ratio=0.8613  angles to PCA axes 1/2/3: 47.1/43.3/85.2  endpoints along ax1: +20.0, -16.8
+   angle to global max dir: 78.5 deg
+W=46.208 mm  ratio=0.7374  angles to PCA axes 1/2/3: 85.9/20.8/69.6  endpoints along ax1: +4.0, +7.3
+  tilt 2°: width drop min/max 0.026/0.038 mm
+  tilt 5°: width drop min/max 0.162/0.238 mm
+  tilt 10°: width drop min/max 0.474/0.948 mm
+--- bump raptor
+W=62.666  +side max +27.814 (verts within .1mm: 51, dist to hole edge 43.23 mm)  -side -34.851 (verts 11, hole 6.29 mm)
+W=62.413  +side max +27.957 (verts within .1mm: 41, dist to hole edge 43.63 mm)  -side -34.457 (verts 10, hole 6.29 mm)
+W=62.384  +side max +27.541 (verts within .1mm: 117, dist to hole edge 42.27 mm)  -side -34.842 (verts 12, hole 6.29 mm)
+boundary verts 1513
+--- bump photogrammetry
+W=62.050  +side max +27.403 (verts within .1mm: 114, dist to hole edge -1.00 mm)  -side -34.647 (verts 29, hole -1.00 mm)
+W=61.998  +side max +27.357 (verts within .1mm: 89, dist to hole edge -1.00 mm)  -side -34.642 (verts 35, hole -1.00 mm)
+W=61.924  +side max +27.531 (verts within .1mm: 77, dist to hole edge -1.00 mm)  -side -34.392 (verts 15, hole -1.00 mm)
+boundary verts 0
