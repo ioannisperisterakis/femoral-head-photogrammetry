@@ -1,0 +1,11 @@
+# Python 3.10+
+numpy
+scipy
+matplotlib
+pillow
+opencv-python
+piexif
+trimesh
+# μόνο για 2_vathmonomisi_kameras/lm.py
+jax
+# μόνο για τις μάσκες του φακέλου 1: PyTorch και SAM 2 (https://github.com/facebookresearch/sam2)
